@@ -7,9 +7,9 @@ type Link struct {
 	srcURL string
 }
 
-func NewLink(uuid uuid.UUID, srcURL string) *Link {
+func NewLink(srcURL string) *Link {
 	return &Link{
-		uuid:   uuid,
+		uuid:   uuid.New(),
 		srcURL: srcURL,
 	}
 }

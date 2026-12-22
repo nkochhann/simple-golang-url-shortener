@@ -43,5 +43,5 @@ func (lr *LinkRepository) Get(uuid uuid.UUID) (*Link, error) {
 		return nil, fmt.Errorf("Error to Exec SELECT statement: %w", err)
 	}
 
-	return NewLink(uuid, srcURL), nil
+	return NewLink(srcURL), nil
 }
